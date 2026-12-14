@@ -1,0 +1,75 @@
+{
+  "type": "synthetic-invoices",
+  "seed": "QA-001",
+  "referenceDate": "2026-12-14T11:14:26",
+  "protection": {
+    "passwordRequired": false,
+    "noPrint": false,
+    "noEdit": false
+  },
+  "records": [
+    {
+      "page": 1,
+      "number": "20261214_1114-001",
+      "date": "2026-12-14",
+      "time": "11:14",
+      "company": "My Company",
+      "client": "QA Tester",
+      "creator": "QA",
+      "description": "Dark chocolate 100g; Olive oil 500ml; Ground coffee 250g; Liquid soap 500ml; Eggs x6; Basmati rice 1kg; Golden apples (kg)",
+      "items": [
+        {
+          "description": "Dark chocolate 100g",
+          "quantity": 4,
+          "unitPrice": 1.9,
+          "lineTotal": 7.6
+        },
+        {
+          "description": "Olive oil 500ml",
+          "quantity": 3,
+          "unitPrice": 6.83,
+          "lineTotal": 20.49
+        },
+        {
+          "description": "Ground coffee 250g",
+          "quantity": 4,
+          "unitPrice": 5.35,
+          "lineTotal": 21.4
+        },
+        {
+          "description": "Liquid soap 500ml",
+          "quantity": 1,
+          "unitPrice": 2.88,
+          "lineTotal": 2.88
+        },
+        {
+          "description": "Eggs x6",
+          "quantity": 3,
+          "unitPrice": 1.61,
+          "lineTotal": 4.83
+        },
+        {
+          "description": "Basmati rice 1kg",
+          "quantity": 1,
+          "unitPrice": 3.02,
+          "lineTotal": 3.02
+        },
+        {
+          "description": "Golden apples (kg)",
+          "quantity": 2,
+          "unitPrice": 2.74,
+          "lineTotal": 5.48
+        }
+      ],
+      "amount": 65.7,
+      "amountDisplay": "$65.70",
+      "subtotal": 65.7,
+      "taxes": [],
+      "taxTotal": 0,
+      "total": 65.7,
+      "totalDisplay": "$65.70",
+      "taxPreset": "none",
+      "footer": "My Company — All rights reserved"
+    }
+  ]
+}
